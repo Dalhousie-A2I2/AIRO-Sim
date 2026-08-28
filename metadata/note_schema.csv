@@ -1,0 +1,12 @@
+field,type,description
+patient_id,string,Synthetic patient identifier
+operation_id,string,Synthetic operation identifier
+note_id,string,Unique synthetic note identifier
+note_type,category,"preoperative_assessment, or_to_cvicu_handoff, postoperative_day1, or discharge_summary"
+note_time,datetime,Synthetic documentation timestamp
+hours_relative_to_surgery,float,Hours from synthetic surgery start; negative values are preoperative
+author_role,category,Generic clinical role; no real clinician names
+available_snapshot,category,"T0, T1, T2, or outcome_only"
+text,string,Naturalistic synthetic clinical text
+template_family,category,Synthetic documentation style family
+synthetic_note_version,string,Generation version

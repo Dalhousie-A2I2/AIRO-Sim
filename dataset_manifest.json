@@ -1,0 +1,104 @@
+{
+  "dataset_name": "AIRO-Sim Synthetic Cardiac Surgery Dataset",
+  "version": "1.0.0",
+  "seed": 54012026,
+  "created_utc": "2026-08-07T12:38:24Z",
+  "operations": 8000,
+  "patients": 7500,
+  "notes": 20000,
+  "primary_target": "comp_neuro_delirium",
+  "target_prevalence_observed_nonmissing": 0.1444570278092362,
+  "files": [
+    {
+      "path": "data/mhc_synthetic_core.csv.gz",
+      "sha256": "bb76659c0c081f1e7cfafc17a619f2ff9aae77d590cce56b8c0bdef99d32357a",
+      "bytes": 837061,
+      "rows": 8000,
+      "version": "1.0.0"
+    },
+    {
+      "path": "data/mhc_synthetic_raw.csv.gz",
+      "sha256": "74b733c0dc0661c5e4d7e3ebede81a4ce359fa16f549531f508eec50a1aea765",
+      "bytes": 716936,
+      "rows": 8000,
+      "version": "1.0.0"
+    },
+    {
+      "path": "data/mhc_synthetic_extended.csv.gz",
+      "sha256": "f6c8985f5755d7b476cbf25c815e5d71d23ab9e25fc4801478610e271cfa643a",
+      "bytes": 199039,
+      "rows": 8000,
+      "version": "1.0.0"
+    },
+    {
+      "path": "data/notes.csv.gz",
+      "sha256": "128cc23a097cd53ffee596d633d6c8395cbdf589d5bb6d1009a2df55850f6134",
+      "bytes": 954878,
+      "rows": 20000,
+      "version": "1.0.0"
+    },
+    {
+      "path": "data/event_log.csv.gz",
+      "sha256": "f4198dc8fc7cb5c884ecd17d243421b2f21dd54dd00372ed7825af23db3e9a07",
+      "bytes": 976902,
+      "rows": 70492,
+      "version": "1.0.0"
+    },
+    {
+      "path": "data/note_concept_annotations_train_validation.csv.gz",
+      "sha256": "490529e661bd7381c3bec51c32a13fa170cb4445c339a8c2bd44ebd7a7fe489e",
+      "bytes": 1200939,
+      "rows": 159000,
+      "version": "1.0.0"
+    },
+    {
+      "path": "data/splits_reference.csv",
+      "sha256": "5286ae83abaf1fcb3ef4319beffa189231e3effed96bf13a1eaa6963098c950a",
+      "bytes": 1037091,
+      "rows": 8000,
+      "version": "1.0.0"
+    },
+    {
+      "path": "metadata/synthetic_data_dictionary.csv",
+      "sha256": "71d835ed4f4328e36b24f2d8b0e4fb593488fe0e8e75ae92aa58ddb01e3ecf97",
+      "bytes": 97909,
+      "rows": 252,
+      "version": "1.0.0"
+    },
+    {
+      "path": "metadata/source_dictionary_crosswalk.csv",
+      "sha256": "36755b537eca435ede23c04ca625ef651d7bab1e006cd3bc667512f2607d6db4",
+      "bytes": 20582,
+      "rows": 252,
+      "version": "1.0.0"
+    },
+    {
+      "path": "metadata/note_schema.csv",
+      "sha256": "ba879b0a78a6c3ad3ac8889850e53d0e9963ce0352c99d757c37d8989667bf41",
+      "bytes": 717,
+      "rows": 11,
+      "version": "1.0.0"
+    },
+    {
+      "path": "metadata/note_generation_metadata.csv.gz",
+      "sha256": "d12d30b1190a7be4eed0069225c504844ddcb5e1d630448eb31ce63451741a23",
+      "bytes": 174444,
+      "rows": 20000,
+      "version": "1.0.0"
+    },
+    {
+      "path": "data/sample_cases.json",
+      "sha256": "89c207c20f27dbf8de482cf4e24c239b10271ab05d8c828c29fe1c1999a16186",
+      "bytes": 16219,
+      "rows": 10,
+      "version": "1.0.0"
+    },
+    {
+      "path": "data/airo_sim.sqlite",
+      "sha256": "d82df00c26dc13d1236fce5a1bf43171ad6d95da1765c878e9a44f375b81790b",
+      "bytes": 45588480,
+      "rows": null,
+      "version": "1.0.0"
+    }
+  ]
+}

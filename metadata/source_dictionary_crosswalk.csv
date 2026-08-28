@@ -1,0 +1,253 @@
+variable_name,source_status,source_form,field_label,available_snapshot,recommended_role,included_in_core,included_in_extended
+patient_id,Synthetic extension or derived field,synthetic_extension,Synthetic patient identifier,research_only,identifier,1,0
+operation_id,Synthetic extension or derived field,synthetic_extension,Synthetic operation identifier,research_only,identifier,1,1
+record_id,MHC-schema field,case,Record ID,T0,feature,1,0
+split_reference,Synthetic extension or derived field,synthetic_extension,Reference patient-grouped chronological split,research_only,split,1,0
+synthetic_year,Synthetic extension or derived field,synthetic_extension,Synthetic calendar year used for temporal analyses,research_only,time,1,0
+admission_date,MHC-schema field,admission,Admission date:,T0,feature,1,0
+procedure_date,MHC-schema field,admission,Procedure date:,T0,feature,1,0
+discharge_date,MHC-schema field,admission,Discharge date:,T0,feature,1,0
+dob,MHC-schema field,admission,Date of birth:,T0,feature,1,0
+age,MHC-schema field,admission,Age at surgery:,T0,feature,1,0
+sex,MHC-schema field,admission,Sex:,T0,feature,1,0
+province,MHC-schema field,case,Province:,T0,feature,1,0
+transfer,MHC-schema field,case,Transfer:,T0,feature,1,0
+same_day_admit,MHC-schema field,case,Same day admit:,T0,feature,1,0
+surgeon_anon,MHC-schema field,study_cohorts,Surgeon anonymize:,research_only,outcome,1,0
+anesthetist_anon,MHC-schema field,study_cohorts,Anesthetist anonymize:,research_only,outcome,1,0
+preop_los_days,Synthetic extension or derived field,synthetic_extension,Days from admission to operation,T0,feature,1,0
+prior_operation_count,Synthetic extension or derived field,synthetic_extension,Number of prior synthetic operations for this patient,T0,feature,1,0
+frailty_feed,MHC-schema field,admission,Feeding:,T0,feature,1,0
+frailty_bath,MHC-schema field,admission,Bathing:,T0,feature,1,0
+frailty_dress,MHC-schema field,admission,Dressing:,T0,feature,1,0
+frailty_transfer,MHC-schema field,admission,Transferring:,T0,feature,1,0
+frailty_toilet,MHC-schema field,admission,Toileting:,T0,feature,1,0
+frailty_continence,MHC-schema field,admission,Continence:,T0,feature,1,0
+frailty_ambul,MHC-schema field,admission,Ambulatory:,T0,feature,1,0
+frailty_ambul_assist,MHC-schema field,admission,Ambulatory without assistance:,T0,feature,1,0
+frailty_cog_impair,MHC-schema field,admission,Documented cognitive impairment:,T0,feature,1,0
+frailty_dementia,MHC-schema field,admission,Documented dementia:,T0,feature,1,0
+frailty_deficit_count,Synthetic extension or derived field,synthetic_extension,Derived count of dependent ADLs plus cognitive/dementia flags,T0,feature,1,0
+frailty_category,Synthetic extension or derived field,synthetic_extension,Derived frailty category,T0,feature,1,0
+weight,MHC-schema field,history,Weight (kgs):,T0,feature,1,0
+height,MHC-schema field,history,Height (cms):,T0,feature,1,0
+bmi,Synthetic extension or derived field,synthetic_extension,Derived body-mass index from synthetic height and weight,T0,feature,1,0
+smoking_history,MHC-schema field,history,Smoking history:,T0,feature,1,0
+smoking_current,MHC-schema field,history,Smoking current:,T0,feature,1,0
+smoking_pack_years,MHC-schema field,history,Smoking pack years:,T0,feature,1,0
+hist_family_cad,MHC-schema field,history,Family History of CAD:,T0,feature,1,0
+hist_diabetes,MHC-schema field,history,Diabetes:,T0,feature,1,0
+hist_diabetes_control,MHC-schema field,history,Diabetes: Control:,T0,feature,1,0
+hist_dyslipidemia,MHC-schema field,history,Dyslipidemia:,T0,feature,1,0
+hist_htn,MHC-schema field,history,Hypertension:,T0,feature,1,0
+hist_phtn,MHC-schema field,history,Pulmonary hypertension:,T0,feature,1,0
+hist_cvd,MHC-schema field,history,Cerebrovascular disease:,T0,feature,1,0
+hist_cva,MHC-schema field,history,Cerebrovascular accident:,T0,feature,1,0
+hist_cva_time,MHC-schema field,history,Cerebrovascular accident: Timeline:,T0,feature,1,0
+hist_pvd,MHC-schema field,history,Peripheral vascular disease:,T0,feature,1,0
+hist_copd,MHC-schema field,history,COPD:,T0,feature,1,0
+hist_intubation,MHC-schema field,history,Preop intubation:,T0,feature,1,0
+hist_ulcer_bleed,MHC-schema field,history,History of peptic ulcer or GI bleed:,T0,feature,1,0
+hist_alcohol,MHC-schema field,history,Alcohol abuse:,T0,feature,1,0
+hist_refuse_blood,MHC-schema field,history,Refusal of blood products:,T0,feature,1,0
+hist_cr_high,MHC-schema field,history,Highest pre-op creatinine:,T0,feature,1,0
+hist_cr_last,MHC-schema field,history,Latest pre-op creatinine:,T0,feature,1,0
+hist_ri,MHC-schema field,history,Renal Insufficiency (Cr 110-176 umol/L):,T0,feature,1,0
+hist_rf,MHC-schema field,history,Renal Failure (Cr >176 umol/L):,T0,feature,1,0
+hist_dialysis,MHC-schema field,history,Dialysis:,T0,feature,1,0
+prev_int,MHC-schema field,previous_intervention,Previous cardiovascular intervention:,T0,feature,1,0
+prev_pci,MHC-schema field,previous_intervention,PCI/Atherectomy:,T0,feature,1,0
+cath_none,MHC-schema field,cath,No cath  done:,T0,feature,1,0
+cath_ef,MHC-schema field,cath,EF:,T0,feature,1,0
+cath_ef_40,MHC-schema field,cath,EF <40:,T0,feature,1,0
+cath_ef_30,MHC-schema field,cath,EF30:,T0,feature,1,0
+cath_ef_method,MHC-schema field,cath,EF method:,T0,feature,1,0
+hist_acs,MHC-schema field,preopmeds,History of ACS:,T0,feature,1,0
+hist_acs_mi_when,MHC-schema field,preopmeds,"If MI, when:",T0,feature,1,0
+hist_chf,MHC-schema field,preopmeds,Congestive heart failure:,T0,feature,1,0
+hist_angina,MHC-schema field,preopmeds,Angina:,T0,feature,1,0
+hist_angina_type,MHC-schema field,preopmeds,Angina type:,T0,feature,1,0
+hist_card_shock,MHC-schema field,preopmeds,Cardiogenic  shock:,T0,feature,1,0
+hist_arrh,MHC-schema field,preopmeds,Arrhythmia:,T0,feature,1,0
+hist_arrh_afib,MHC-schema field,preopmeds,Atrial fib:,T0,feature,1,0
+hist_arrh_pacemaker,MHC-schema field,preopmeds,Pacemaker:,T0,feature,1,0
+ccs_class,MHC-schema field,status,CCS:,T0,feature,1,0
+nyha_class,MHC-schema field,status,NYHA:,T0,feature,1,0
+preop_meds_bb,MHC-schema field,preopmeds,Beta Blockers:,T0,feature,1,0
+preop_meds_asa,MHC-schema field,preopmeds,Aspirin:,T0,feature,1,0
+preop_meds_heparin_iv,MHC-schema field,preopmeds,Heparin iv:,T0,feature,1,0
+preop_meds_statin,MHC-schema field,preopmeds,Statin:,T0,feature,1,0
+planned_procedure_group,Synthetic extension or derived field,synthetic_extension,Planned procedure group known before surgery,T0,feature,1,0
+proc_category,MHC-schema field,op_proc,Procedure category:,T1,feature,1,0
+proc_cab,MHC-schema field,op_proc,CAB:,T1,feature,1,0
+proc_valve,MHC-schema field,op_proc,Valve:,T1,feature,1,0
+proc_card,MHC-schema field,op_proc,Other cardiac procedure:,T1,feature,1,0
+proc_ncard,MHC-schema field,op_proc,Other non-cardiac procedure:,T1,feature,1,0
+proc_valve_rpl_av,MHC-schema field,op_proc,Valve: Replace: AVR:,T1,feature,1,0
+proc_valve_rpl_mv,MHC-schema field,op_proc,Valve: Replace: MVR:,T1,feature,1,0
+proc_valve_rep_mv,MHC-schema field,op_proc,Valve: Repair: MVR:,T1,feature,1,0
+proc_tavi,MHC-schema field,op_proc,TAVI:,T1,feature,1,0
+proc_ncard_ao,MHC-schema field,op_proc,Other non-cardiac procedure: Aortic surgery:,T1,feature,1,0
+proc_ncard_ao_arch,MHC-schema field,op_proc,Other non-cardiac procedure: Aortic surgery: Arch:,T1,feature,1,0
+proc_card_maze,MHC-schema field,op_proc,Other cardiac procedure: Maze:,T1,feature,1,0
+dx_cad,MHC-schema field,op_proc,CAD,T1,feature,1,0
+dx_valve,MHC-schema field,op_proc,Valvular,T1,feature,1,0
+dx_ao_aner,MHC-schema field,op_proc,Aortic Aneurysm,T1,feature,1,0
+dx_myop,MHC-schema field,op_proc,Cardiomyopathy,T1,feature,1,0
+sternotomy_num,MHC-schema field,status,Redo sternotomy:,T0,feature,1,0
+cvproc_num,MHC-schema field,status,Redo CV procedure:,T0,feature,1,0
+procedure_status,MHC-schema field,status,Status:,T0,feature,1,0
+cabg_dis_vlv_num,MHC-schema field,cabg,# Critically Diseased Vessels:,T1,feature,1,0
+cpb_sternotomy,MHC-schema field,cpb,Sternotomy:,T1,feature,1,0
+cpb_mini_sternotomy,MHC-schema field,cpb,Mini-sternotomy:,T1,feature,1,0
+cpb_thoracotomy,MHC-schema field,cpb,Thoracotomy:,T1,feature,1,0
+cpb_endovascular,MHC-schema field,cpb,Endovascular:,T1,feature,1,0
+cpb_onpump,MHC-schema field,cpb,On-pump case:,T1,feature,1,0
+cpb_onpump_convert,MHC-schema field,cpb,On-pump case: Conversion from off-pump to on-pump:,T1,feature,1,0
+cpb_clamp_time,MHC-schema field,cpb,Clamp time:,T1,feature,1,0
+cpb_pump_time,MHC-schema field,cpb,Pump time:,T1,feature,1,0
+cpb_ca_time,MHC-schema field,cpb,Circulatory arrest time:,T1,feature,1,0
+cpb_return_cpb,MHC-schema field,cpb,Return to CPB for any reason:,T1,feature,1,0
+cpb_low_temp,MHC-schema field,cpb,Lowest core temperature:,T1,feature,1,0
+cpb_preop_hb,MHC-schema field,cpb,Preop Hb:,T1,feature,1,0
+cpb_iabp,MHC-schema field,cpb,IABP:,T1,feature,1,0
+cpb_comp,MHC-schema field,cpb,Intraop complications:,T1,feature,1,0
+cpb_comp_wean,MHC-schema field,cpb,Difficulty weaning from CPB:,T1,feature,1,0
+cpb_comp_bleed,MHC-schema field,cpb,Bleeding:,T1,feature,1,0
+cpb_inovas_1plus,MHC-schema field,cpb,1 or more inotropes/vasopressors on arrival in CVICU:,T1,feature,1,0
+cpb_inovas_2plus,MHC-schema field,cpb,2 or more inotropes/vasopressors on arrival in CVICU:,T1,feature,1,0
+postop_bldprod,MHC-schema field,blood_cardiac,Blood or related products:,T2,feature,1,0
+postop_bldprod_rbc,MHC-schema field,blood_cardiac,RBC:,T2,feature,1,0
+postop_bldprod_ffp,MHC-schema field,blood_cardiac,FFP:,T2,feature,1,0
+postop_bldprod_plate,MHC-schema field,blood_cardiac,Platelets:,T2,feature,1,0
+postop_bldprod_intraop,MHC-schema field,blood_cardiac,Intraop:,T2,feature,1,0
+postop_bldprod_le48h,MHC-schema field,blood_cardiac,0-48 h Postop:,T2,feature,1,0
+postop_bldprod_gt48h,MHC-schema field,blood_cardiac,>48 h Postop:,T2,feature,1,0
+comp_any,MHC-schema field,blood_cardiac,Complications:,outcome_only,outcome,1,0
+comp_op,MHC-schema field,blood_cardiac,Complications: Operative:,outcome_only,outcome,1,0
+comp_op_bleed_tamp,MHC-schema field,blood_cardiac,Re-op for: Bleed or Tamponade:,outcome_only,outcome,1,0
+comp_card,MHC-schema field,blood_cardiac,Cardiac complications:,outcome_only,outcome,1,0
+comp_card_lcos,MHC-schema field,blood_cardiac,"Low CO (>1 inotrope/vasopressor for >48h, or IABP):",outcome_only,outcome,1,0
+comp_card_arrest,MHC-schema field,blood_cardiac,Cardiac arrest:,outcome_only,outcome,1,0
+comp_card_afib,MHC-schema field,blood_cardiac,Atrial Fib:,outcome_only,outcome,1,0
+comp_card_afib_new,MHC-schema field,blood_cardiac,New Atrial Fib:,outcome_only,outcome,1,0
+comp_periop_mi,MHC-schema field,blood_cardiac,Periop Ml:,outcome_only,outcome,1,0
+comp_infect,MHC-schema field,gi_pulm,Complications: Infection:,outcome_only,outcome,1,0
+comp_infect_stern_super,MHC-schema field,gi_pulm,Sternum - superficial:,outcome_only,outcome,1,0
+comp_infect_stern_deep,MHC-schema field,gi_pulm,Sternum - deep:,outcome_only,outcome,1,0
+comp_infect_sepsis,MHC-schema field,gi_pulm,Septicemia:,outcome_only,outcome,1,0
+comp_infect_uti,MHC-schema field,gi_pulm,UTI:,outcome_only,outcome,1,0
+comp_neuro,MHC-schema field,gi_pulm,Complications: Neurologic:,outcome_only,outcome,1,0
+comp_neuro_stroke_pm,MHC-schema field,gi_pulm,"Stroke, permanent:",outcome_only,outcome,1,0
+comp_neuro_stroke_tr,MHC-schema field,gi_pulm,TIA or transient stroke:,outcome_only,outcome,1,0
+comp_neuro_delirium,MHC-schema field,gi_pulm,Delirium:,outcome_only,target,1,0
+delirium_onset_hours,Synthetic extension or derived field,synthetic_extension,Synthetic extension: hours from surgery start to delirium onset,outcome_only,outcome,1,0
+comp_pulm,MHC-schema field,gi_pulm,Complications: Pulmonary:,outcome_only,outcome,1,0
+comp_pulm_long_vent,MHC-schema field,gi_pulm,Ventilator prolonged:,outcome_only,outcome,1,0
+comp_pulm_pneumonia,MHC-schema field,gi_pulm,Pneumonia:,outcome_only,outcome,1,0
+comp_pulm_reintub,MHC-schema field,gi_pulm,Reintubation:,T2,feature,1,0
+comp_pulm_hours_vent,MHC-schema field,gi_pulm,Hours ventilated:,T2,feature,1,0
+comp_pulm_hours_icu,MHC-schema field,gi_pulm,Hours in ICU:,outcome_only,outcome,1,0
+cvicu_readmit,MHC-schema field,cvicu_vasc,Any ICU Readmission (same hospitalization):,outcome_only,outcome,1,0
+comp_renal,MHC-schema field,cvicu_vasc,Renal Failure (Cr>176):,T2,feature,1,0
+comp_renal_type,MHC-schema field,cvicu_vasc,Renal failure type:,outcome_only,outcome,1,0
+postop_dialysis,MHC-schema field,cvicu_vasc,Dialysis required:,outcome_only,outcome,1,0
+postop_cr,MHC-schema field,cvicu_vasc,Highest CR:,T2,feature,1,0
+dc_location,MHC-schema field,discharge,Discharged to:,outcome_only,outcome,1,0
+mort_in_hosp,MHC-schema field,discharge,In-hospital mortality:,outcome_only,outcome,1,0
+mort_in_or,MHC-schema field,discharge,Expired in OR:,outcome_only,outcome,1,0
+postop_los_days,Synthetic extension or derived field,synthetic_extension,Derived postoperative length of stay,outcome_only,outcome,1,0
+total_los_days,Synthetic extension or derived field,synthetic_extension,Derived total length of stay,outcome_only,outcome,1,0
+prev_cab,MHC-schema field,previous_intervention,CAB:,T0,feature,0,1
+prev_valve,MHC-schema field,previous_intervention,Valve:,T0,feature,0,1
+prev_tavi,MHC-schema field,previous_intervention,TAVI:,T0,feature,0,1
+prev_pci_same_adm,MHC-schema field,previous_intervention,PCI same admission as surgery:,T0,feature,0,1
+prev_pci_acc,MHC-schema field,previous_intervention,PCI accident:,T0,feature,0,1
+prev_pci_acc_emer,MHC-schema field,previous_intervention,"If accident, was emergent surgery required:",T0,feature,0,1
+prev_pci_fail,MHC-schema field,previous_intervention,Failed PCI:,T0,feature,0,1
+cath_lvedp,MHC-schema field,cath,LVEDP:,T0,feature,0,1
+cath_angio_accident,MHC-schema field,cath,Angiographic accident:,T0,feature,0,1
+hist_arrh_vent,MHC-schema field,preopmeds,Ventricular:,T0,feature,0,1
+hist_arrh_block,MHC-schema field,preopmeds,Heart block:,T0,feature,0,1
+hist_arrh_other,MHC-schema field,preopmeds,Other arrhythmia:,T0,feature,0,1
+preop_meds_ace,MHC-schema field,preopmeds,ACE Inhibitors:,T0,feature,0,1
+preop_meds_aiira,MHC-schema field,preopmeds,AII RA:,T0,feature,0,1
+preop_meds_ca,MHC-schema field,preopmeds,Ca Antagonists:,T0,feature,0,1
+preop_meds_steroid,MHC-schema field,preopmeds,Steroids:,T0,feature,0,1
+preop_meds_tica,MHC-schema field,preopmeds,Ticagrelor:,T0,feature,0,1
+preop_meds_plavix,MHC-schema field,preopmeds,Plavix:,T0,feature,0,1
+preop_meds_warfarin,MHC-schema field,preopmeds,Warfarin:,T0,feature,0,1
+preop_meds_doac,MHC-schema field,preopmeds,DOAC:,T0,feature,0,1
+preop_meds_ap_stopped,MHC-schema field,preopmeds,Antiplatelet stopped prior to surgery:,T0,feature,0,1
+procedure_status_inhouse,MHC-schema field,status,"If waiting in-house, where:",T0,feature,0,1
+cabg_lm_dis,MHC-schema field,cabg,Left Main Disease ? 50%:,T1,feature,0,1
+cabg_endart,MHC-schema field,cabg,Endarterectomy performed:,T1,feature,0,1
+cabg_anast_distal_num,MHC-schema field,cabg,# of Dist Anast:,T1,feature,0,1
+cabg_anast_proximal_num,MHC-schema field,cabg,# of Prox Anast:,T1,feature,0,1
+cabg_grafts_ima_num,MHC-schema field,cabg,# of IMA Grafts:,T1,feature,0,1
+cabg_anast_distal_ima_num,MHC-schema field,cabg,# of IMA Dist Anast:,T1,feature,0,1
+cabg_ty_graft,MHC-schema field,cabg,Any T-graft or Y-graft:,T1,feature,0,1
+cabg_graft_flows,MHC-schema field,cabg,Graft flows measured:,T1,feature,0,1
+cabg_graft_revision,MHC-schema field,cabg,Intraop graft revision:,T1,feature,0,1
+cabg_endo_complete,MHC-schema field,cabg,Endoscopic vein harvest completed:,T1,feature,0,1
+sten_lm,MHC-schema field,cabg,LM: Stenosis:,T1,feature,0,1
+sten_lad,MHC-schema field,cabg,LAD: Stenosis:,T1,feature,0,1
+sten_cx,MHC-schema field,cabg,Cx: Stenosis:,T1,feature,0,1
+sten_pda,MHC-schema field,cabg,PDA: Stenosis:,T1,feature,0,1
+cond_lad,MHC-schema field,cabg,LAD: Conduit:,T1,feature,0,1
+cond_om1,MHC-schema field,cabg,OM1: Conduit:,T1,feature,0,1
+cond_pda,MHC-schema field,cabg,PDA: Conduit:,T1,feature,0,1
+anas_lad,MHC-schema field,cabg,LAD: Anastomotic Technique:,T1,feature,0,1
+anas_om1,MHC-schema field,cabg,OM1: Anastomotic Technique:,T1,feature,0,1
+anas_pda,MHC-schema field,cabg,PDA: Anastomotic Technique:,T1,feature,0,1
+vlv_disease_av,MHC-schema field,valve_disease,Disease: Aortic:,T1,feature,0,1
+vlv_sten_av,MHC-schema field,valve_disease,Stenosis: Aortic:  What does Yes and No mean? Does design make sense?,T1,feature,0,1
+vlv_insuf_av,MHC-schema field,valve_disease,Insufficiency: Aortic:,T1,feature,0,1
+vlv_etio_av_1,MHC-schema field,valve_disease,"Etiology 1: Aortic:  (A few of the older options didn't come over, ex. ""Prolapse"" x 14)  Other box?",T1,feature,0,1
+vlv_disease_mv,MHC-schema field,valve_disease,Disease: Mitral:,T1,feature,0,1
+vlv_sten_mv,MHC-schema field,valve_disease,Stenosis: Mitral:  What does Yes and No mean? Does design make sense?,T1,feature,0,1
+vlv_insuf_mv,MHC-schema field,valve_disease,Insufficiency: Mitral:,T1,feature,0,1
+vlv_etio_mv_1,MHC-schema field,valve_disease,"Etiology 1: Mitral:  (A few of the older options didn't come over, ex. ""Prolapse"" x 14)  Other box?",T1,feature,0,1
+vlv_proc_av_1,MHC-schema field,valve_surgery,Aortic: Procedure 1:,T1,feature,0,1
+vlv_implant_model_av,MHC-schema field,valve_surgery,Prothesis: Implant:  600 of these didn't come over due to variation,T1,feature,0,1
+vlv_implant_size_av,MHC-schema field,valve_surgery,Implant size:,T1,feature,0,1
+vlv_implant_type_av,MHC-schema field,valve_surgery,Implant type:,T1,feature,0,1
+vlv_tee_insuff_av,MHC-schema field,valve_surgery,Aortic procedure: Post-procedure TEE findings: Insufficiency:,T1,feature,0,1
+vlv_proc_mv_1,MHC-schema field,valve_surgery,Mitral: Procedure 1:,T1,feature,0,1
+vlv_implant_model_mv,MHC-schema field,valve_surgery,Prothesis: Implant:,T1,feature,0,1
+vlv_implant_size_mv,MHC-schema field,valve_surgery,Implant size:,T1,feature,0,1
+vlv_implant_type_mv,MHC-schema field,valve_surgery,Implant type:,T1,feature,0,1
+vlv_tee_insuff_mv,MHC-schema field,valve_surgery,Mitral procedure: Post-procedure TEE findings: Insufficiency:,T1,feature,0,1
+cpb_cardioplegia,MHC-schema field,cpb,Cardioplegia:,T1,feature,0,1
+cpb_cardioplegia_ante,MHC-schema field,cpb,Cardioplegia: Infusion Mode: Antegrade:,T1,feature,0,1
+cpb_cardioplegia_retro,MHC-schema field,cpb,Cardioplegia: Infusion Mode: Retrograde:,T1,feature,0,1
+cpb_intraop_tee,MHC-schema field,cpb,Intraop TEE:,T1,feature,0,1
+cpb_iabp_when,MHC-schema field,cpb,IABP: When:,T1,feature,0,1
+cpb_comp_graft,MHC-schema field,cpb,Revision of bypass graft(s):,T1,feature,0,1
+cpb_comp_valve,MHC-schema field,cpb,Revision of valve procedure:,T1,feature,0,1
+postop_bldprod_cryo,MHC-schema field,blood_cardiac,Cryo:,T2,feature,0,1
+postop_bldprod_fib,MHC-schema field,blood_cardiac,Fibrinogen:,T2,feature,0,1
+postop_bldprod_fviia,MHC-schema field,blood_cardiac,FVIIa:,T2,feature,0,1
+postop_bldprod_vitk,MHC-schema field,blood_cardiac,Vit K complex:,T2,feature,0,1
+postop_angiogram,MHC-schema field,blood_cardiac,Postop Angiogram:,outcome_only,outcome,0,1
+postop_pci,MHC-schema field,blood_cardiac,Postop PCI:,outcome_only,outcome,0,1
+postop_tee,MHC-schema field,blood_cardiac,Postop TEE:,outcome_only,outcome,0,1
+comp_card_block,MHC-schema field,blood_cardiac,Heart block:,outcome_only,outcome,0,1
+comp_card_perm_pacer,MHC-schema field,blood_cardiac,Permanent pacemaker for CHB:,outcome_only,outcome,0,1
+comp_infect_thorac,MHC-schema field,gi_pulm,Thoracotomy:,outcome_only,outcome,0,1
+comp_infect_leg,MHC-schema field,gi_pulm,Leg:,outcome_only,outcome,0,1
+comp_infect_arm,MHC-schema field,gi_pulm,Arm:,outcome_only,outcome,0,1
+comp_infect_endo,MHC-schema field,gi_pulm,Endocarditis:,outcome_only,outcome,0,1
+comp_pulm_embol,MHC-schema field,gi_pulm,Pulmonary embolism:,outcome_only,outcome,0,1
+comp_pulm_pneumothorax,MHC-schema field,gi_pulm,Pneumothorax:,outcome_only,outcome,0,1
+comp_pulm_chest,MHC-schema field,gi_pulm,Chest Tube / Tap:,outcome_only,outcome,0,1
+cvicu_readmit_vent,MHC-schema field,cvicu_vasc,Ventilation required during readmission:,outcome_only,outcome,0,1
+postop_dialysis_crrt,MHC-schema field,cvicu_vasc,CRRT:,outcome_only,outcome,0,1
+dc_meds_ace,MHC-schema field,discharge,ACE Inhibitors:,outcome_only,outcome,0,1
+dc_meds_bb,MHC-schema field,discharge,Beta Blockers:,outcome_only,outcome,0,1
+dc_meds_asa,MHC-schema field,discharge,Aspirin:,outcome_only,outcome,0,1
+dc_meds_plavix,MHC-schema field,discharge,Plavix:,outcome_only,outcome,0,1
+dc_meds_warfarin,MHC-schema field,discharge,Warfarin:,outcome_only,outcome,0,1
+dc_meds_doac,MHC-schema field,discharge,DOAC's:,outcome_only,outcome,0,1
+dc_meds_statin,MHC-schema field,discharge,Statin:,outcome_only,outcome,0,1
+dc_meds_tica,MHC-schema field,discharge,Ticagrelor:,outcome_only,outcome,0,1

@@ -1,0 +1,392 @@
+[
+  {
+    "case_id": "DEMO_01",
+    "patient_id": "P05213",
+    "operation_id": "O05545",
+    "split_reference": "validation",
+    "T0_structured": {
+      "age": "56",
+      "sex": "Female",
+      "procedure_status": "Elective",
+      "planned_procedure_group": "CAB + Other",
+      "frailty_deficit_count": 0.0,
+      "frailty_cog_impair": 0.0,
+      "frailty_dementia": 0.0,
+      "hist_cva": 0.0,
+      "hist_diabetes": 1.0,
+      "hist_cr_last": 67.0,
+      "hist_copd": 0.0,
+      "hist_chf": 0.0,
+      "hist_arrh_afib": 0.0,
+      "cath_ef": 66.0,
+      "nyha_class": "I",
+      "cpb_preop_hb": 138.0
+    },
+    "T0_note": "PRE-OP OPTIMIZATION NOTE | 56-year-old woman; listed as elective. | PLAN: planned CAB + Other | FUNCTION: not documented | HISTORY: currently smokes, no alcohol use disorder documented, diabetes managed with insulin, no COPD | CARDIAC/LABS: ventricular function estimated at 66%, Cr 67 micromol/L pre-op, pre-op Hb 138 g/L.",
+    "T1_structured": {
+      "proc_category": "CAB + Other",
+      "cpb_pump_time": 121.0,
+      "cpb_clamp_time": 82.0,
+      "cpb_iabp": 0.0,
+      "cpb_inovas_2plus": 0.0,
+      "postop_bldprod_intraop": 0.0
+    },
+    "T1_handoff": "OR-CVICU SBAR: underwent CAB + Other. CPB 121 min; cross-clamp 82 min; no intraoperative blood products; no IABP; arrives without vasoactive support; no major intraoperative complication recorded.",
+    "outcome": {
+      "postoperative_delirium": 0,
+      "total_los_days": "12"
+    },
+    "notice": "Entirely synthetic; not for clinical use."
+  },
+  {
+    "case_id": "DEMO_02",
+    "patient_id": "P03595",
+    "operation_id": "O03827",
+    "split_reference": "train",
+    "T0_structured": {
+      "age": "82",
+      "sex": "Male",
+      "procedure_status": "Urgent",
+      "planned_procedure_group": "Valve",
+      "frailty_deficit_count": 6.0,
+      "frailty_cog_impair": 1.0,
+      "frailty_dementia": 1.0,
+      "hist_cva": 0.0,
+      "hist_diabetes": 1.0,
+      "hist_cr_last": null,
+      "hist_copd": 0.0,
+      "hist_chf": 1.0,
+      "hist_arrh_afib": 1.0,
+      "cath_ef": 65.0,
+      "nyha_class": "I",
+      "cpb_preop_hb": 147.0
+    },
+    "T0_note": "ANESTHESIA PRE-OP REVIEW - 82-year-old man; listed as urgent. Planned operation: planned Valve. Baseline function: baseline functional limitation (severe frailty); needs help with bathing, toileting, ambulation. documented dementia at baseline. Comorbidity summary: no prior stroke or TIA recorded; no alcohol use disorder documented; diabetes managed with oral; renal function is not flagged as impaired; chronic or prior atrial fibrillation; LVEF approximately 65%. Labs reviewed: latest creatinine 97 umol/L; pre-op Hb 147 g/L.",
+    "T1_structured": {
+      "proc_category": "Valve",
+      "cpb_pump_time": 108.0,
+      "cpb_clamp_time": 84.0,
+      "cpb_iabp": 0.0,
+      "cpb_inovas_2plus": null,
+      "postop_bldprod_intraop": 0.0
+    },
+    "T1_handoff": "Anesthesia handoff: underwent Valve. Operative details: CPB 108 min. cross-clamp 84 min. no intraoperative blood products. no IABP. arrives without vasoactive support. no major intraoperative complication recorded.",
+    "outcome": {
+      "postoperative_delirium": 1,
+      "total_los_days": "17"
+    },
+    "notice": "Entirely synthetic; not for clinical use."
+  },
+  {
+    "case_id": "DEMO_03",
+    "patient_id": "P04964",
+    "operation_id": "O05281",
+    "split_reference": "validation",
+    "T0_structured": {
+      "age": "70",
+      "sex": "Male",
+      "procedure_status": "Elective",
+      "planned_procedure_group": "CAB",
+      "frailty_deficit_count": null,
+      "frailty_cog_impair": null,
+      "frailty_dementia": null,
+      "hist_cva": 1.0,
+      "hist_diabetes": 0.0,
+      "hist_cr_last": 118.0,
+      "hist_copd": 1.0,
+      "hist_chf": 0.0,
+      "hist_arrh_afib": 0.0,
+      "cath_ef": 67.0,
+      "nyha_class": "No symptoms",
+      "cpb_preop_hb": 137.0
+    },
+    "T0_note": "PREOPERATIVE ASSESSMENT\nPatient: 70-year-old man; listed as elective.\nFunctional/cognitive: no documented cognitive impairment or dementia\nRelevant history: currently smokes. mild-to-moderate renal insufficiency\nCardiac status: no clinical heart failure history. no known atrial fibrillation. most recent EF 67%\nRecent labs: latest creatinine 118 umol/L\nPlan: planned CAB.",
+    "T1_structured": {
+      "proc_category": "CAB",
+      "cpb_pump_time": 100.0,
+      "cpb_clamp_time": 72.0,
+      "cpb_iabp": 0.0,
+      "cpb_inovas_2plus": 0.0,
+      "postop_bldprod_intraop": 0.0
+    },
+    "T1_handoff": "CVICU handoff - underwent CAB | CPB 100 min | cross-clamp 72 min | no intraoperative blood products | no IABP | arrives without vasoactive support | no major intraoperative complication recorded.",
+    "outcome": {
+      "postoperative_delirium": 0,
+      "total_los_days": "14"
+    },
+    "notice": "Entirely synthetic; not for clinical use."
+  },
+  {
+    "case_id": "DEMO_04",
+    "patient_id": "P02418",
+    "operation_id": "O02575",
+    "split_reference": "train",
+    "T0_structured": {
+      "age": "80",
+      "sex": "Male",
+      "procedure_status": "Emergent/Salvage",
+      "planned_procedure_group": "CAB + Valve",
+      "frailty_deficit_count": 0.0,
+      "frailty_cog_impair": 0.0,
+      "frailty_dementia": 0.0,
+      "hist_cva": 1.0,
+      "hist_diabetes": 1.0,
+      "hist_cr_last": 133.0,
+      "hist_copd": 0.0,
+      "hist_chf": 0.0,
+      "hist_arrh_afib": 1.0,
+      "cath_ef": 41.0,
+      "nyha_class": "III",
+      "cpb_preop_hb": 120.0
+    },
+    "T0_note": "PREOPERATIVE ASSESSMENT\nPatient: 80-year-old man; listed as emergent/salvage.\nFunctional/cognitive: independent with all recorded ADLs and ambulates without assistance\nRelevant history: history of prior CVA (remote). currently smokes. diabetes managed with insulin. mild-to-moderate renal insufficiency\nCardiac status: no clinical heart failure history. most recent EF 41%\nRecent labs: Cr 133 micromol/L pre-op\nPlan: planned CAB + Valve.",
+    "T1_structured": {
+      "proc_category": "CAB + Valve",
+      "cpb_pump_time": 353.0,
+      "cpb_clamp_time": 256.0,
+      "cpb_iabp": 0.0,
+      "cpb_inovas_2plus": 1.0,
+      "postop_bldprod_intraop": 1.0
+    },
+    "T1_handoff": "Anesthesia handoff: underwent CAB + Valve. Operative details: CPB 353 min. cross-clamp 256 min. received intraoperative blood products. no IABP. arrives on two or more vasoactive infusions. no major intraoperative complication recorded.",
+    "outcome": {
+      "postoperative_delirium": 0,
+      "total_los_days": "15"
+    },
+    "notice": "Entirely synthetic; not for clinical use."
+  },
+  {
+    "case_id": "DEMO_05",
+    "patient_id": "P05861",
+    "operation_id": "O06223",
+    "split_reference": "test",
+    "T0_structured": {
+      "age": "82",
+      "sex": "Female",
+      "procedure_status": "Elective",
+      "planned_procedure_group": "Valve",
+      "frailty_deficit_count": 5.0,
+      "frailty_cog_impair": 1.0,
+      "frailty_dementia": 1.0,
+      "hist_cva": 1.0,
+      "hist_diabetes": 1.0,
+      "hist_cr_last": 77.0,
+      "hist_copd": 0.0,
+      "hist_chf": 0.0,
+      "hist_arrh_afib": 1.0,
+      "cath_ef": 45.0,
+      "nyha_class": "I",
+      "cpb_preop_hb": 107.0
+    },
+    "T0_note": "PREOPERATIVE ASSESSMENT\nPatient: 82-year-old woman; listed as elective.\nFunctional/cognitive: baseline functional limitation (severe frailty); needs help with dressing. documented dementia at baseline\nRelevant history: history of prior CVA (remote). no alcohol use disorder documented. diabetes managed with oral. renal function is not flagged as impaired\nCardiac status: no clinical heart failure history. chronic or prior atrial fibrillation. ventricular function estimated at 45%\nRecent labs: Not included in this note.\nPlan: planned Valve.",
+    "T1_structured": {
+      "proc_category": "Valve",
+      "cpb_pump_time": 112.0,
+      "cpb_clamp_time": 67.0,
+      "cpb_iabp": 0.0,
+      "cpb_inovas_2plus": 0.0,
+      "postop_bldprod_intraop": 1.0
+    },
+    "T1_handoff": "CVICU ARRIVAL HANDOFF | underwent Valve | CPB 112 min | cross-clamp 67 min | received intraoperative blood products | no IABP | arrives on one vasoactive infusion | intraoperative course complicated by difficulty separating from bypass.",
+    "outcome": {
+      "postoperative_delirium": 1,
+      "total_los_days": "16"
+    },
+    "notice": "Entirely synthetic; not for clinical use."
+  },
+  {
+    "case_id": "DEMO_06",
+    "patient_id": "P00588",
+    "operation_id": "O00618",
+    "split_reference": "train",
+    "T0_structured": {
+      "age": "57",
+      "sex": "Female",
+      "procedure_status": "Inhouse",
+      "planned_procedure_group": "Other",
+      "frailty_deficit_count": 0.0,
+      "frailty_cog_impair": 0.0,
+      "frailty_dementia": 0.0,
+      "hist_cva": 1.0,
+      "hist_diabetes": 0.0,
+      "hist_cr_last": 65.0,
+      "hist_copd": 0.0,
+      "hist_chf": 0.0,
+      "hist_arrh_afib": 0.0,
+      "cath_ef": 61.0,
+      "nyha_class": "I",
+      "cpb_preop_hb": 120.0
+    },
+    "T0_note": "Pre-op: 57-year-old woman; listed as inhouse. history of prior CVA (remote); currently smokes; no diabetes; renal function is not flagged as impaired; no COPD; no clinical heart failure history; no known atrial fibrillation; latest creatinine 65 umol/L; hemoglobin 120 g/L. For planned Other.",
+    "T1_structured": {
+      "proc_category": "Other",
+      "cpb_pump_time": 143.0,
+      "cpb_clamp_time": 112.0,
+      "cpb_iabp": 0.0,
+      "cpb_inovas_2plus": 0.0,
+      "postop_bldprod_intraop": 0.0
+    },
+    "T1_handoff": "Anesthesia handoff: underwent Other. Operative details: CPB 143 min. cross-clamp 112 min. no intraoperative blood products. no IABP. arrives without vasoactive support. no major intraoperative complication recorded.",
+    "outcome": {
+      "postoperative_delirium": 0,
+      "total_los_days": "14"
+    },
+    "notice": "Entirely synthetic; not for clinical use."
+  },
+  {
+    "case_id": "DEMO_07",
+    "patient_id": "P06729",
+    "operation_id": "O07162",
+    "split_reference": "shadow",
+    "T0_structured": {
+      "age": "73",
+      "sex": "Female",
+      "procedure_status": "Emergent",
+      "planned_procedure_group": "CAB + Other",
+      "frailty_deficit_count": 2.0,
+      "frailty_cog_impair": 0.0,
+      "frailty_dementia": 0.0,
+      "hist_cva": 0.0,
+      "hist_diabetes": 0.0,
+      "hist_cr_last": 79.0,
+      "hist_copd": 0.0,
+      "hist_chf": 1.0,
+      "hist_arrh_afib": 1.0,
+      "cath_ef": 39.0,
+      "nyha_class": "II",
+      "cpb_preop_hb": 123.0
+    },
+    "T0_note": "PRE-OP OPTIMIZATION NOTE | 73-year-old woman; listed as emergent. | PLAN: planned CAB + Other | FUNCTION: baseline functional limitation (mild frailty); needs help with transfers | HISTORY: renal function is not flagged as impaired, no COPD | CARDIAC/LABS: history of congestive heart failure, chronic or prior atrial fibrillation, LVEF approximately 39%, latest creatinine 79 umol/L, pre-op Hb 123 g/L.",
+    "T1_structured": {
+      "proc_category": "CAB + Other",
+      "cpb_pump_time": 218.0,
+      "cpb_clamp_time": 138.0,
+      "cpb_iabp": 0.0,
+      "cpb_inovas_2plus": 1.0,
+      "postop_bldprod_intraop": 0.0
+    },
+    "T1_handoff": "CVICU ARRIVAL HANDOFF | underwent CAB + Other | CPB 218 min | cross-clamp 138 min | no intraoperative blood products | no IABP | arrives on two or more vasoactive infusions | intraoperative course complicated by difficulty separating from bypass.",
+    "outcome": {
+      "postoperative_delirium": 0,
+      "total_los_days": "16"
+    },
+    "notice": "Entirely synthetic; not for clinical use."
+  },
+  {
+    "case_id": "DEMO_08",
+    "patient_id": "P00034",
+    "operation_id": "O00036",
+    "split_reference": "train",
+    "T0_structured": {
+      "age": "44",
+      "sex": "Female",
+      "procedure_status": "Urgent",
+      "planned_procedure_group": "Valve + Other",
+      "frailty_deficit_count": null,
+      "frailty_cog_impair": null,
+      "frailty_dementia": null,
+      "hist_cva": 0.0,
+      "hist_diabetes": 0.0,
+      "hist_cr_last": 56.0,
+      "hist_copd": 0.0,
+      "hist_chf": 0.0,
+      "hist_arrh_afib": 0.0,
+      "cath_ef": 47.0,
+      "nyha_class": "II",
+      "cpb_preop_hb": 138.0
+    },
+    "T0_note": "Pre-op: 44-year-old woman; listed as urgent. remote smoking history; renal function is not flagged as impaired; no COPD; ventricular function estimated at 47%; latest creatinine 56 umol/L. For planned Valve + Other.",
+    "T1_structured": {
+      "proc_category": "Valve + Other",
+      "cpb_pump_time": 215.0,
+      "cpb_clamp_time": 153.0,
+      "cpb_iabp": 0.0,
+      "cpb_inovas_2plus": 0.0,
+      "postop_bldprod_intraop": 0.0
+    },
+    "T1_handoff": "Anesthesia handoff: underwent Valve + Other. Operative details: CPB 215 min. cross-clamp 153 min. no intraoperative blood products. no IABP. arrives on one vasoactive infusion.",
+    "outcome": {
+      "postoperative_delirium": 0,
+      "total_los_days": "12"
+    },
+    "notice": "Entirely synthetic; not for clinical use."
+  },
+  {
+    "case_id": "DEMO_09",
+    "patient_id": "P02399",
+    "operation_id": "O02554",
+    "split_reference": "train",
+    "T0_structured": {
+      "age": "72",
+      "sex": "Female",
+      "procedure_status": "Elective",
+      "planned_procedure_group": "Valve + Other",
+      "frailty_deficit_count": null,
+      "frailty_cog_impair": 0.0,
+      "frailty_dementia": 0.0,
+      "hist_cva": 0.0,
+      "hist_diabetes": 1.0,
+      "hist_cr_last": 71.0,
+      "hist_copd": 0.0,
+      "hist_chf": 0.0,
+      "hist_arrh_afib": 1.0,
+      "cath_ef": 58.0,
+      "nyha_class": "I",
+      "cpb_preop_hb": 130.0
+    },
+    "T0_note": "PREOPERATIVE ASSESSMENT\nPatient: 72-year-old woman; listed as elective.\nFunctional/cognitive: baseline functional limitation (mild frailty); needs help with bathing, transfers\nRelevant history: no prior stroke or TIA recorded. no alcohol use disorder documented. diabetes managed with oral. renal function is not flagged as impaired. no COPD\nCardiac status: no clinical heart failure history. LVEF approximately 58%\nRecent labs: pre-op Hb 130 g/L\nPlan: planned Valve + Other.",
+    "T1_structured": {
+      "proc_category": "Valve",
+      "cpb_pump_time": 112.0,
+      "cpb_clamp_time": 83.0,
+      "cpb_iabp": 0.0,
+      "cpb_inovas_2plus": 0.0,
+      "postop_bldprod_intraop": 1.0
+    },
+    "T1_handoff": "OR-CVICU SBAR: underwent Valve. CPB 112 min; cross-clamp 83 min; received intraoperative blood products; no IABP; arrives on one vasoactive infusion; no major intraoperative complication recorded.",
+    "outcome": {
+      "postoperative_delirium": 0,
+      "total_los_days": "8"
+    },
+    "notice": "Entirely synthetic; not for clinical use."
+  },
+  {
+    "case_id": "DEMO_10",
+    "patient_id": "P02749",
+    "operation_id": "O02927",
+    "split_reference": "train",
+    "T0_structured": {
+      "age": "45",
+      "sex": "Male",
+      "procedure_status": "Elective",
+      "planned_procedure_group": "Other",
+      "frailty_deficit_count": 1.0,
+      "frailty_cog_impair": 0.0,
+      "frailty_dementia": 0.0,
+      "hist_cva": 0.0,
+      "hist_diabetes": 0.0,
+      "hist_cr_last": 50.0,
+      "hist_copd": 0.0,
+      "hist_chf": 0.0,
+      "hist_arrh_afib": 0.0,
+      "cath_ef": 64.0,
+      "nyha_class": "I",
+      "cpb_preop_hb": 143.0
+    },
+    "T0_note": "PREOPERATIVE ASSESSMENT\nPatient: 45-year-old man; listed as elective.\nFunctional/cognitive: Not fully documented.\nRelevant history: no smoking history documented. renal function is not flagged as impaired. no COPD\nCardiac status: ventricular function estimated at 64%\nRecent labs: Cr 50 micromol/L pre-op. hemoglobin 143 g/L\nPlan: planned Other.",
+    "T1_structured": {
+      "proc_category": "Other",
+      "cpb_pump_time": null,
+      "cpb_clamp_time": null,
+      "cpb_iabp": 0.0,
+      "cpb_inovas_2plus": 0.0,
+      "postop_bldprod_intraop": 0.0
+    },
+    "T1_handoff": "CVICU ARRIVAL HANDOFF | underwent Other | off-pump case | no intraoperative blood products | no IABP | arrives without vasoactive support | no major intraoperative complication recorded.",
+    "outcome": {
+      "postoperative_delirium": 0,
+      "total_los_days": "9"
+    },
+    "notice": "Entirely synthetic; not for clinical use."
+  }
+]
